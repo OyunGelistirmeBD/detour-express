@@ -1,0 +1,19 @@
+DETOUR EXPRESS v3.6 - ANA EKRANA EKLENEBİLİR SÜRÜM
+
+Neden: WhatsApp içinden açınca oyun her seferinde "geçici" tarayıcıda açılıyor ve kayıt tutmuyor.
+Çözüm: Oyunu bir internet adresine koyup telefonun kendi tarayıcısından açmak ve "Ana ekrana ekle" demek.
+
+1) ADRESE KOYMA (bir kez, ücretsiz, ~2 dk) - Netlify Drop
+   - Bilgisayardan app.netlify.com/drop adresine gir (ücretsiz hesap aç).
+   - Bu zipi aç, içindeki KLASÖRÜ (index.html'in bulunduğu) sayfaya sürükle bırak.
+   - Sana xxxx.netlify.app gibi bir adres verir. Bu adres sabit kalır.
+
+2) TELEFONA EKLEME
+   iPhone: adresi SAFARİ'de aç > Paylaş düğmesi > "Ana Ekrana Ekle".
+   Android: adresi CHROME'da aç > ⋮ menü > "Uygulamayı yükle" / "Ana ekrana ekle".
+   Sonra oyun normal bir uygulama gibi tam ekran açılır, ilerlemen kalır.
+
+3) ARKADAŞLARA: WhatsApp'tan sadece adresi gönder; onlar da aynı adımı yapar.
+
+NOT: Kayıt, her cihazın kendi tarayıcısında tutulur. Adres değişirse kayıt yeni adrese taşınmaz;
+bu yüzden adresi bir kez belirleyip değiştirme. Güncelleme: aynı siteye yeni klasörü yükle, adres aynı kalır.
